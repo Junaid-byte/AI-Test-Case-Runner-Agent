@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(update-config)",
+      "Skill(update-config:*)",
+      "mcp__playwright__browser_console_messages",
+      "mcp__playwright__browser_close",
+      "Bash(npx @playwright/mcp@latest --help)",
+      "Bash(node -e \"require\\('@playwright/test'\\)\")",
+      "Bash(npx playwright *)",
+      "Bash(npm install *)",
+      "Bash(where playwright *)",
+      "Bash(node -e \"require\\('playwright'\\)\")",
+      "Bash(node -e \"const {chromium} = require\\('playwright'\\); console.log\\('Playwright OK, version:', require\\('playwright/package.json'\\).version\\);\")",
+      "Bash(node staff-timeslip-test.js)",
+      "Bash(node staff-timeslip-debug.js)",
+      "Bash(node staff-timeslip-debug2.js)",
+      "Bash(node staff-timeslip-v2.js)",
+      "Bash(node staff-timeslip-v3.js)",
+      "Bash(node staff-timeslip-retest.js)",
+      "PowerShell(Get-Content \"$env:APPDATA\\\\Claude\\\\claude_desktop_config.json\" -ErrorAction SilentlyContinue; Get-Content \"$env:USERPROFILE\\\\.claude\\\\settings.json\" -ErrorAction SilentlyContinue)",
+      "PowerShell(npx --yes @modelcontextprotocol/server-puppeteer --version 2>&1)",
+      "PowerShell(npx mcp-server-chrome --version 2>&1)",
+      "mcp__playwright__browser_network_request",
+      "mcp__playwright__browser_drag"
+    ]
+  }
+}
